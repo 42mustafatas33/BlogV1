@@ -67,31 +67,36 @@ export const site = {
   },
   stack: ['Git & GitHub', 'Python', 'Elektronik', 'Notlar', 'Astro'],
   /** Kategori simgeleri ve açıklamaları */
-  categoryMeta: {
-    Yazılım: {
-      icon: 'code',
-      tone: 'contrast',
-      description: 'Programlama temelleri, araçlar ve kodlama notları',
+categoryMeta: {
+    Tarih: {
+      icon: 'landmark',
+      tone: 'accent',
+      description: 'Tarihsel olaylar, dönem analizleri ve uygarlık notları',
     },
-    Teknoloji: {
+    Elektronik: {
       icon: 'cpu',
       tone: 'contrast',
-      description: 'Sistemler, donanım ve teknik incelemeler',
+      description: 'Devre tasarımı, gömülü sistemler ve donanım notları',
     },
-    Notlar: {
-      icon: 'pen-line',
+    Havacılık: {
+      icon: 'plane',
+      tone: 'steel',
+      description: 'Havacılık sistemleri, uçuş mekaniği ve aviyonik notları',
+    },
+    'Yapay Zeka': {
+      icon: 'brain',
+      tone: 'contrast',
+      description: 'Makine öğrenmesi, görüntü işleme ve yapay zeka uygulamaları',
+    },
+    Bilim: {
+      icon: 'atom',
       tone: 'accent',
-      description: 'Kısa özetler, kavram açıklamaları ve çalışma notları',
+      description: 'Fizik, matematik ve temel bilim kavramları',
     },
     Projeler: {
       icon: 'rocket',
-      tone: 'accent',
-      description: 'Sıfırdan denediğim ve geliştirdiğim uygulamalar',
-    },
-    Rehber: {
-      icon: 'layers',
       tone: 'steel',
-      description: 'Adım adım kurulum ve nasıl yapılır anlatımları',
+      description: 'Geliştirdiğim uygulamalar, sistemler ve teknik çalışmalar',
     },
   } as Record<string, { icon: string; tone: 'accent' | 'contrast' | 'steel'; description: string }>,
   /** Ana sayfa altındaki kayan bilgi bandı */
