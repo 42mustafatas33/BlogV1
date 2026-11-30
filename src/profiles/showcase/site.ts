@@ -10,13 +10,13 @@ export interface FlipPanel {
 }
 
 export const site = {
-  siteName: '拾光集',
+  siteName: 'Diital Atölyem',
   /** 站点完整 URL(影响 RSS/canonical);部署时可用 SITE_URL 环境变量覆盖 */
   siteUrl: 'https://blog.example.com',
-  siteNameEn: 'SHIGUANG',
-  author: '拾光捡金',
-  bio: '逐梦的年华，于斑驳树影中，窥见细数的曾经',
-  shortBio: '写代码，写文字，记录把问题想清楚的过程。',
+  siteNameEn: '',
+  author: 'Mustafa',
+  bio: 'Bir meraklının atölyesindeki defterin dijital hali',
+  shortBio: 'Merhaba, ben Mustafa. Bu site meraklı bir üniversite öğrencisinin araştırdığı ve öğrendiği şeyleri not ettiği daha sonrasında ise bu konularda kendini geliştirirken yaptıklarını paylaştığı yerdir. 。',
   avatar: '/images/avatar.svg',
   /** 头像裁切焦点(object-position),竖向人像建议 'center 30%' */
   avatarPosition: 'center',
