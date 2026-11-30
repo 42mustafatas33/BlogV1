@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap');
+
 /* ============================================
    设计系统:语义化变量 + 双色主题
    Bright / Dark 两套固定主题,通过 html[data-theme] 切换
@@ -6,18 +8,13 @@
 :root {
   /* 字体系统:TL 别名为自托管字体(scripts/fetch-fonts.mjs),族名独特,
      不受本机安装的同名 Noto 字体干扰;回退链刻意不含 Noto 原名 */
-  --font-display: 'TL Display', 'TL Serif', 'Songti SC', 'SimSun', serif;
-  --font-body: 'TL Sans', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
-  --font-ui: 'TL UI', 'TL Sans', 'PingFang SC', system-ui, sans-serif;
-  /* mono 栈末尾垫 TL Sans/雅黑:拉丁等宽字体不含中文字形,中文落入
-     generic monospace 会被 Windows 映射成 NSimSun(点阵细体) */
-  --font-mono: 'TL Mono', 'SF Mono', ui-monospace, 'Cascadia Code', Consolas, 'TL Sans', 'Microsoft YaHei', monospace;
-
-  /* 展示艺术体(public/fonts/custom.css,子集化生成):品牌=首页 hero,stage=章节页大字 */
-  --font-brand: 'TL Baige', 'TL Serif', 'Songti SC', serif;
-  --font-stage: 'TL WYJ', 'TL Serif', 'Songti SC', serif;
-  /* 标题中英翻滚的英文层(蔡云汉行书拉丁子集) */
-  --font-flip-en: 'TL CYH', 'TL Display', serif;
+ --font-display: 'Lora', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-brand: 'Lora', Georgia, serif;
+  --font-stage: 'Lora', Georgia, serif;
+  --font-flip-en: 'Inter', system-ui, sans-serif;
 
   /* 字号阶梯:中文小字下限 12px(11px 笔画无法完整排布,全站禁用) */
   --text-xs: 12px;
