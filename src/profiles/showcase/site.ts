@@ -10,39 +10,37 @@ export interface FlipPanel {
 }
 
 export const site = {
-  siteName: 'Diital Atölyem',
-  /** 站点完整 URL(影响 RSS/canonical);部署时可用 SITE_URL 环境变量覆盖 */
-  siteUrl: 'https://blog.example.com',
-  siteNameEn: '',
+  siteName: 'Dijital Atölyem',
+  /** Sitenin tam adresi */
+  siteUrl: 'https://blogv1-5uj.pages.dev',
+  siteNameEn: 'MUSTAFA.DEV',
   author: 'Mustafa',
-  bio: 'Bir meraklının atölyesindeki defterin dijital hali',
-  shortBio: 'Merhaba, ben Mustafa. Bu site meraklı bir üniversite öğrencisinin araştırdığı ve öğrendiği şeyleri not ettiği daha sonrasında ise bu konularda kendini geliştirirken yaptıklarını paylaştığı yerdir. 。',
-  avatar: '/images/avatar',
-  /** 头像裁切焦点(object-position),竖向人像建议 'center 30%' */
+  bio: 'Öğrenirken öğretmek: yeni konuları kavrama, deneme ve sadeleştirme defteri.',
+  shortBio: 'Yeni öğrendiğim konuları not alıyor, düzenliyor ve paylaşıyorum.',
+  avatar: '/images/avatar.svg',
+  /** Avatar kırpma odağı */
   avatarPosition: 'center',
-  /** 默认主题:system=跟随系统;light/dark=固定默认(访客手动切换后仍记住其选择) */
-  themeDefault: 'system' as 'system' | 'light' | 'dark',
-  email: '1mustafaatas1@gmail.com',
+  /** Varsayılan tema: 'system' | 'light' | 'dark' */
+  themeDefault: 'dark' as 'system' | 'light' | 'dark',
+  email: 'iletisim@example.com',
   navigation: [
-    { label: 'Ana sSyfa', href: '/', icon: 'home' },
+    { label: 'Ana Sayfa', href: '/', icon: 'home' },
     { label: 'Arşiv', href: '/archive', icon: 'archive' },
     { label: 'Etiketler', href: '/tags', icon: 'tag' },
     { label: 'Kategoriler', href: '/categories', icon: 'folder' },
     { label: 'Bağlantılar', href: '/links', icon: 'link' },
   ],
   socialLinks: [
-          { label: 'GitHub', href: 'https://github.com/42mustafatas33', icon: 'github' },
-          { label: 'Extension', href: 'https://github.com/42mustafatas33/TowardsLight_extension', icon: 'puzzle' },
-          { label: 'Template', href: 'https://github.com/42mustafatas33/TowardsLight', icon: 'database' }
-        ],
+    { label: 'GitHub', href: 'https://github.com/42mustafatas33', icon: 'github' },
+  ],
   homeHero: {
     greeting: 'Merhaba, ben Mustafa',
     titleEn: 'Öğren & Paylaş',
-    tagline: '一名数字守望者的赛博自留地',
+    tagline: 'Bilgiyi en iyi öğrenmenin yolu onu başkasına anlatmaktır.',
     intro:
-      'Bilgiyi en iyi öğrenmenin yolu onu başkasına anlatmaktır.',
+      'Yeni öğrendiğim kavramları, teknik notları ve kendi deneyimlerimi kalıcı hale getirmek için tuttuğum dijital çalışma defteri.',
     background: '/images/hero-bg-2.svg',
-    /** 图上文字模式:auto=按处理后背景亮度自动;on-dark=浅字;on-light=深字(仅影响亮色主题,深色主题一律收暗配浅字) */
+    /** Görsel üzeri yazı modu: 'auto' | 'on-dark' | 'on-light' */
     textMode: 'auto' as 'auto' | 'on-dark' | 'on-light',
   },
   pageBackdrops: {
@@ -52,71 +50,68 @@ export const site = {
     links: '',
   },
 
-  /** 各内容页文案:标题 + 描述;详情页标题为插值模板,留在代码里 */
+  /** Sayfa başlıkları ve açıklamaları */
   pages: {
     archive: { title: 'Arşiv', titleEn: 'Arşiv', description: 'Yayınlanan tüm notlar ve yazılar kronolojik sırayla.' },
     tags: { title: 'Etiketler', titleEn: 'Etiketler', description: 'Konu başlıklarına göre ayrılmış detaylı etiketler.' },
     categories: { title: 'Kategoriler', titleEn: 'Kategoriler', description: 'Yazıların toplandığı ana çalışma alanları.' },
     links: { title: 'Bağlantılar', titleEn: 'Bağlantılar', description: 'Kullandığım araçlar, faydalı kaynaklar ve hesaplarım.' },
     notFound: {
-      title: 'sayfa bulunamadı',
-     description: 'Aradığın sayfa taşınmış veya adres hatalı girilmiş olabilir. Ana sayfadan tüm yazılara ulaşabilirsin.',
+      title: 'Sayfa Bulunamadı',
+      description: 'Aradığın sayfa taşınmış veya adres hatalı girilmiş olabilir. Ana sayfadan tüm yazılara ulaşabilirsin.',
     },
   },
   currentStatus: {
     mode: 'building' as 'writing' | 'building' | 'available' | 'offline',
-    text: 'Araştırıp öğreniyor ve kendimi geliştirirken paylaşıyorum',
+    text: 'Yeni konular öğreniyor ve blogumu düzenliyorum',
   },
-  stack: ['Astro', 'TypeScript', 'Node.js', 'SQLite', 'Tailwind-free CSS'],
-  /** 分类视觉配置:图标 + 双色池色调 + 描述;未配置的分类用 folder + accent 兜底 */
+  stack: ['Git & GitHub', 'Python', 'Elektronik', 'Notlar', 'Astro'],
+  /** Kategori simgeleri ve açıklamaları */
   categoryMeta: {
-    前端: {
+    Yazılım: {
       icon: 'code',
       tone: 'contrast',
-      description: '浏览器里发生的事:渲染、性能、框架与交互细节',
+      description: 'Programlama temelleri, araçlar ve kodlama notları',
     },
-    工具: {
-      icon: 'wrench',
+    Teknoloji: {
+      icon: 'cpu',
       tone: 'contrast',
-      description: '提升日常效率的软件与工作流',
+      description: 'Sistemler, donanım ve teknik incelemeler',
     },
-    随笔: {
+    Notlar: {
       icon: 'pen-line',
       tone: 'accent',
-      description: '技术之外，或技术与生活交界处的想法',
+      description: 'Kısa özetler, kavram açıklamaları ve çalışma notları',
     },
-    折腾记录: {
+    Projeler: {
       icon: 'rocket',
       tone: 'accent',
-      description: '从零到一把某个东西跑起来的过程',
+      description: 'Sıfırdan denediğim ve geliştirdiğim uygulamalar',
     },
-    博客搭建: {
+    Rehber: {
       icon: 'layers',
       tone: 'steel',
-      description: '关于这个博客本身:内容模型、配置与主题系统',
+      description: 'Adım adım kurulum ve nasıl yapılır anlatımları',
     },
   } as Record<string, { icon: string; tone: 'accent' | 'contrast' | 'steel'; description: string }>,
-  /** 首页介绍区底部的翻牌栏:两套内容定时滚换 */
+  /** Ana sayfa altındaki kayan bilgi bandı */
   flipRow: {
     interval: 3000,
     panels: [
       {
-        label: 'STACK',
+        label: 'ODAK ALANLARI',
         items: [
-          { icon: 'omega', text: 'Astro' },
-          { icon: 'file-type', text: 'TypeScript' },
-          { icon: 'cpu', text: 'Node.js' },
-          { icon: 'database', text: 'SQLite' },
-          { icon: 'wind', text: 'Tailwind-free CSS' },
+          { icon: 'terminal', text: 'Git & Terminal' },
+          { icon: 'code', text: 'Python & Yapay Zeka' },
+          { icon: 'cpu', text: 'Sistem & Donanım' },
+          { icon: 'book-open', text: 'Öğrenme Notları' },
         ],
       },
       {
-        label: 'CONNECT',
+        label: 'İLETİŞİM',
         items: [
-          { icon: 'github', text: 'github.com/chenshiguang', href: 'https://github.com' },
-          { icon: 'mail', text: 'hi@example.com', href: 'mailto:hi@example.com' },
-          { icon: 'map-pin', text: '杭州' },
-          { icon: 'rss', text: 'RSS 订阅', href: '/rss.xml' },
+          { icon: 'github', text: 'github.com/42mustafatas33', href: 'https://github.com/42mustafatas33' },
+          { icon: 'rss', text: 'RSS Akışı', href: '/rss.xml' },
         ],
       },
     ] as FlipPanel[],
