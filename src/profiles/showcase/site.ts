@@ -17,30 +17,30 @@ export const site = {
   author: 'Mustafa',
   bio: 'Bir meraklının atölyesindeki defterin dijital hali',
   shortBio: 'Merhaba, ben Mustafa. Bu site meraklı bir üniversite öğrencisinin araştırdığı ve öğrendiği şeyleri not ettiği daha sonrasında ise bu konularda kendini geliştirirken yaptıklarını paylaştığı yerdir. 。',
-  avatar: '/images/avatar.svg',
+  avatar: '/images/avatar',
   /** 头像裁切焦点(object-position),竖向人像建议 'center 30%' */
   avatarPosition: 'center',
   /** 默认主题:system=跟随系统;light/dark=固定默认(访客手动切换后仍记住其选择) */
   themeDefault: 'system' as 'system' | 'light' | 'dark',
-  email: 'hi@example.com',
+  email: '1mustafaatas1@gmail.com',
   navigation: [
-    { label: 'Home', href: '/', icon: 'home' },
-    { label: 'Archive', href: '/archive', icon: 'archive' },
-    { label: 'Tags', href: '/tags', icon: 'tag' },
-    { label: 'Categories', href: '/categories', icon: 'folder' },
-    { label: 'Links', href: '/links', icon: 'link' },
+    { label: 'Ana sSyfa', href: '/', icon: 'home' },
+    { label: 'Arşiv', href: '/archive', icon: 'archive' },
+    { label: 'Etiketler', href: '/tags', icon: 'tag' },
+    { label: 'Kategoriler', href: '/categories', icon: 'folder' },
+    { label: 'Bağlantılar', href: '/links', icon: 'link' },
   ],
   socialLinks: [
-          { label: 'GitHub', href: 'https://github.com/iceforYuri', icon: 'github' },
-          { label: 'Extension', href: 'https://github.com/iceforYuri/TowardsLight_extension', icon: 'puzzle' },
-          { label: 'Template', href: 'https://github.com/iceforYuri/TowardsLight', icon: 'database' }
+          { label: 'GitHub', href: 'https://github.com/42mustafatas33', icon: 'github' },
+          { label: 'Extension', href: 'https://github.com/42mustafatas33/TowardsLight_extension', icon: 'puzzle' },
+          { label: 'Template', href: 'https://github.com/42mustafatas33/TowardsLight', icon: 'database' }
         ],
   homeHero: {
-    greeting: '拾光集',
-    titleEn: 'TowardsLight',
+    greeting: 'Merhaba, ben Mustafa',
+    titleEn: 'Öğren & Paylaş',
     tagline: '一名数字守望者的赛博自留地',
     intro:
-      '于拾光中窥见昨日的恍惚，那犹豫与今日一致',
+      'Bilgiyi en iyi öğrenmenin yolu onu başkasına anlatmaktır.',
     background: '/images/hero-bg-2.svg',
     /** 图上文字模式:auto=按处理后背景亮度自动;on-dark=浅字;on-light=深字(仅影响亮色主题,深色主题一律收暗配浅字) */
     textMode: 'auto' as 'auto' | 'on-dark' | 'on-light',
@@ -54,18 +54,18 @@ export const site = {
 
   /** 各内容页文案:标题 + 描述;详情页标题为插值模板,留在代码里 */
   pages: {
-    archive: { title: '归档', titleEn: 'Archive', description: '写过的所有文章，按年份排列。' },
-    tags: { title: '标签', titleEn: 'Tags', description: '文章按主题打的标签，比分类更细一些。' },
-    categories: { title: '分类', titleEn: 'Categories', description: '文章的大致归属，每个分类是一种长期关心的事。' },
-    links: { title: '链接', titleEn: 'Links', description: '我常用的工具、常去的社区、认可的平台。不是导航站，是个人选择。' },
+    archive: { title: 'Arşiv', titleEn: 'Arşiv', description: 'Yayınlanan tüm notlar ve yazılar kronolojik sırayla.' },
+    tags: { title: 'Etiketler', titleEn: 'Etiketler', description: 'Konu başlıklarına göre ayrılmış detaylı etiketler.' },
+    categories: { title: 'Kategoriler', titleEn: 'Kategoriler', description: 'Yazıların toplandığı ana çalışma alanları.' },
+    links: { title: 'Bağlantılar', titleEn: 'Bağlantılar', description: 'Kullandığım araçlar, faydalı kaynaklar ve hesaplarım.' },
     notFound: {
-      title: '这一页不存在',
-      description: '链接可能已经过期，或者地址打错了。文章都还在，从下面回去就能找到。',
+      title: 'sayfa bulunamadı',
+     description: 'Aradığın sayfa taşınmış veya adres hatalı girilmiş olabilir. Ana sayfadan tüm yazılara ulaşabilirsin.',
     },
   },
   currentStatus: {
     mode: 'building' as 'writing' | 'building' | 'available' | 'offline',
-    text: '正在把这个博客迁到 Astro',
+    text: 'Araştırıp öğreniyor ve kendimi geliştirirken paylaşıyorum',
   },
   stack: ['Astro', 'TypeScript', 'Node.js', 'SQLite', 'Tailwind-free CSS'],
   /** 分类视觉配置:图标 + 双色池色调 + 描述;未配置的分类用 folder + accent 兜底 */
