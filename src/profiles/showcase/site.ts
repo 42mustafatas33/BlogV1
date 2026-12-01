@@ -17,7 +17,7 @@ export const site = {
   author: 'Mustafa',
   bio: 'Öğrenirken öğretmek: yeni konuları kavrama, deneme ve sadeleştirme defteri.',
   shortBio: 'Yeni öğrendiğim konuları not alıyor, düzenliyor ve paylaşıyorum.',
-  avatar: '/images/avatar.svg',
+  avatar: '/images/avatar',
   /** Avatar kırpma odağı */
   avatarPosition: 'center',
   /** Varsayılan tema: 'system' | 'light' | 'dark' */
