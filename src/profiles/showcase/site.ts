@@ -10,7 +10,7 @@ export interface FlipPanel {
 }
 
 export const site = {
-  siteName: 'Dijital Atölyem',
+  siteName: 'Dijital Ajandam',
   /** Sitenin tam adresi */
   siteUrl: 'https://blogv1-5uj.pages.dev',
   siteNameEn: 'MUSTAFA.DEV',
@@ -22,7 +22,7 @@ export const site = {
   avatarPosition: 'center',
   /** Varsayılan tema: 'system' | 'light' | 'dark' */
   themeDefault: 'dark' as 'system' | 'light' | 'dark',
-  email: 'iletisim@example.com',
+  email: '1mustafaatas1@gmail.com',
   navigation: [
     { label: 'Ana Sayfa', href: '/', icon: 'home' },
     { label: 'Arşiv', href: '/archive', icon: 'archive' },
@@ -34,11 +34,11 @@ export const site = {
     { label: 'GitHub', href: 'https://github.com/42mustafatas33', icon: 'github' },
   ],
   homeHero: {
-    greeting: 'Merhaba, ben Mustafa',
+    greeting: 'Merhaba, Ben Mustafa',
     titleEn: 'Öğren & Paylaş',
     tagline: 'Bilgiyi en iyi öğrenmenin yolu onu başkasına anlatmaktır.',
     intro:
-      'Yeni öğrendiğim kavramları, teknik notları ve kendi deneyimlerimi kalıcı hale getirmek için tuttuğum dijital çalışma defteri.',
+      'Yeni öğrendiğim kavramları, bilgileri, teknik notları ve kendi deneyimlerimi kalıcı hale getirmek için tuttuğum dijital ajandam.',
     background: '/images/hero-bg-2.svg',
     /** Görsel üzeri yazı modu: 'auto' | 'on-dark' | 'on-light' */
     textMode: 'auto' as 'auto' | 'on-dark' | 'on-light',
@@ -63,7 +63,7 @@ export const site = {
   },
   currentStatus: {
     mode: 'building' as 'writing' | 'building' | 'available' | 'offline',
-    text: 'Yeni konular öğreniyor ve blogumu düzenliyorum',
+    text: 'Yeni konular öğreniyor ve bloğumu düzenliyorum.',
   },
   stack: ['Git & GitHub', 'Python', 'Elektronik', 'Notlar', 'Astro'],
   /** Kategori simgeleri ve açıklamaları */
