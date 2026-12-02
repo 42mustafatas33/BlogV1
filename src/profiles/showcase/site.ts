@@ -62,14 +62,14 @@ export const site = {
     },
   },
   currentStatus: {
-    mode: 'building' as 'writing' | 'building' | 'available' | 'offline',
+    mode: 'Geliştiriyor' as 'writing' | 'Geliştiriyor' | 'available' | 'offline',
     text: 'Yeni konular öğreniyor ve bloğumu düzenliyorum.',
   },
   stack: ['Git & GitHub', 'Python', 'Elektronik', 'Notlar', 'Astro'],
   /** Kategori simgeleri ve açıklamaları */
 categoryMeta: {
     Tarih: {
-      icon: 'landmark',
+      icon: 'book-open',
       tone: 'accent',
       description: 'Tarihsel olaylar, dönem analizleri ve uygarlık notları',
     },
@@ -79,22 +79,22 @@ categoryMeta: {
       description: 'Devre tasarımı, gömülü sistemler ve donanım notları',
     },
     Havacılık: {
-      icon: 'plane',
+      icon: 'rocket',
       tone: 'steel',
       description: 'Havacılık sistemleri, uçuş mekaniği ve aviyonik notları',
     },
     'Yapay Zeka': {
-      icon: 'brain',
+      icon: 'puzzle',
       tone: 'contrast',
       description: 'Makine öğrenmesi, görüntü işleme ve yapay zeka uygulamaları',
     },
     Bilim: {
-      icon: 'atom',
+      icon: 'omega',
       tone: 'accent',
       description: 'Fizik, matematik ve temel bilim kavramları',
     },
     Projeler: {
-      icon: 'rocket',
+      icon: 'compass',
       tone: 'steel',
       description: 'Geliştirdiğim uygulamalar, sistemler ve teknik çalışmalar',
     },
@@ -106,10 +106,10 @@ categoryMeta: {
       {
         label: 'ODAK ALANLARI',
         items: [
-          { icon: 'landmark', text: 'Tarih' },
-          { icon: 'plane', text: 'Havacılık' },
-          { icon: 'brain', text: 'Yapay Zeka' },
-          { icon: 'atom', text: 'Bilim' },
+          { icon: 'book-open', text: 'Tarih' },
+          { icon: 'rocket', text: 'Havacılık' },
+          { icon: 'puzzle', text: 'Yapay Zeka' },
+          { icon: 'omega', text: 'Bilim' },
           { icon: 'cpu', text: 'Elektronik' },
         ],
       },
