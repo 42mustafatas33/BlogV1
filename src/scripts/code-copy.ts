@@ -14,8 +14,8 @@ export function initCodeCopy(): void {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'code-copy-btn';
-    btn.setAttribute('aria-label', '复制代码');
-    btn.title = '复制';
+    btn.setAttribute('aria-label', 'Kodu kopyala');
+    btn.title = 'Kopyala';
     btn.innerHTML = COPY_ICON;
     btn.addEventListener('click', async () => {
       const code = pre.querySelector('code');
@@ -24,14 +24,14 @@ export function initCodeCopy(): void {
         await navigator.clipboard.writeText(code.innerText);
         btn.classList.add('copied');
         btn.innerHTML = CHECK_ICON;
-        btn.setAttribute('aria-label', '已复制');
+        btn.setAttribute('aria-label', 'Kopyalandı');
         window.setTimeout(() => {
           btn.classList.remove('copied');
           btn.innerHTML = COPY_ICON;
-          btn.setAttribute('aria-label', '复制代码');
+          btn.setAttribute('aria-label', 'Kodu kopyala');
         }, 1200);
       } catch {
-        btn.title = '复制失败,请手动选择';
+        btn.title = 'Kopyalanamadı, lütfen manuel seçin';
       }
     });
     pre.appendChild(btn);

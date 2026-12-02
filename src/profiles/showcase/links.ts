@@ -12,20 +12,20 @@ export interface LinkGroupDef {
 
 /** 链接分组:id 供链接的 group 字段引用,label 为页面显示名;tone 给整组浸染色调 */
 export const linkGroups = [
-  { id: 'towards-light', label: 'TowardsLight', description: '流光定影，拾光逐金', tone: 'accent' },
-  { id: 'code', label: 'Code', description: '代码托管与开源项目', tone: 'steel' },
-  { id: 'build', label: 'Build', description: '构建本站与日常项目的工具链',
+  { id: 'towards-light', label: 'TowardsLight', description: 'Tema ve proje bağlantıları', tone: 'accent' },
+  { id: 'code', label: 'Kod', description: 'Kod barındırma ve açık kaynak projeler', tone: 'steel' },
+  { id: 'build', label: 'Araç Zinciri', description: 'Bu siteyi ve günlük projeleri oluşturduğum araçlar',
       tone: 'contrast'
 },
-  { id: 'write', label: 'Write', description: '写作平台与笔记工具',
+  { id: 'write', label: 'Yazım', description: 'Yazı platformları ve not alma araçları',
       tone: 'steel'
 },
-  { id: 'explore', label: 'Explore', description: '学习与查证的去处'
+  { id: 'explore', label: 'Keşfet', description: 'Öğrenme ve kaynak araştırma durakları'
 },
-  { id: 'community', label: 'Community', description: '常逛的社区', tone: 'contrast' },
-  { id: 'tools', label: 'Tools', description: '日常在用的软件' },
-  { id: 'elsewhere', label: 'Elsewhere', description: '其他地方也能找到我' },
-  { id: 'currently-using', label: 'Currently Using', description: '当前正在用的服务' },
+  { id: 'community', label: 'Topluluk', description: 'Sık takip ettiğim topluluklar', tone: 'contrast' },
+  { id: 'tools', label: 'Araçlar', description: 'Günlük kullandığım yazılımlar' },
+  { id: 'elsewhere', label: 'Diğer', description: 'Beni bulabileceğiniz diğer platformlar' },
+  { id: 'currently-using', label: 'Şu An Kullandıklarım', description: 'Aktif olarak kullandığım servisler' },
 ] as const satisfies readonly LinkGroupDef[];
 
 export type LinkGroupId = (typeof linkGroups)[number]['id'];
@@ -47,18 +47,18 @@ export interface TechLink {
 export const techLinks: TechLink[] = [
   {
     title: 'GitHub',
-    description: '代码、实验和一些开源小项目',
+    description: 'Kodlar, deneyler ve bazı açık kaynak küçük projeler',
     href: 'https://github.com/iceforYuri',
     group: 'code',
     icon: 'github',
     external: true,
     featured: true,
     home: true,
-    status: '每天使用',
+    status: 'Her gün',
   },
   {
     title: 'Codeberg',
-    description: '放一些不太想绑在大平台上的仓库',
+    description: 'Büyük platformlara bağlamak istemediğim bazı depolar',
     href: 'https://codeberg.org',
     group: 'code',
     icon: 'git-branch',
@@ -66,28 +66,28 @@ export const techLinks: TechLink[] = [
   },
   {
                                 title: 'TowardsLight-Plunge',
-                                description: '独属于TowardsLight的博客管理扩展',
+                                description: 'TowardsLight için özel blog yönetim eklentisi',
                                 href: 'https://github.com/iceforYuri/TowardsLight_extension',
                                 group: 'build',
                                 icon: 'puzzle',
                                 external: true,
                                 featured: true,
                                 home: true,
-                                status: 'available',
+                                status: 'aktif',
                               },
   {
       title: 'Astro',
-      description: '这个博客现在跑在它上面，内容优先，交付的 JS 很少',
+      description: 'Bu blog şu an onun üzerinde çalışıyor; içerik odaklı, çok az JS gönderiyor',
       href: 'https://astro.build',
       group: 'build',
       icon: 'rocket',
       external: true,
       featured: true,
-      status: '本站使用',
+      status: 'Bu sitede',
     },
   {
       title: 'Vite',
-      description: '日常项目的默认构建工具，快得理所当然',
+      description: 'Günlük projelerin varsayılan derleme aracı, olağanüstü hızlı',
       href: 'https://vite.dev',
       group: 'build',
       icon: 'zap',
@@ -95,7 +95,7 @@ export const techLinks: TechLink[] = [
     },
   {
       title: 'MDN Web Docs',
-      description: '查 Web API 的第一站，比任何二手教程都可靠',
+      description: 'Web API kontrolü için ilk durak, her türlü ikincil rehberden daha güvenilir',
       href: 'https://developer.mozilla.org',
       group: 'explore',
       icon: 'book-open',
@@ -104,7 +104,7 @@ export const techLinks: TechLink[] = [
     },
   {
       title: 'web.dev',
-      description: '性能和可用性相关的系统文章，常翻常新',
+      description: 'Performans ve kullanılabilirlik üzerine düzenli güncellenen sistem yazıları',
       href: 'https://web.dev',
       group: 'explore',
       icon: 'compass',
@@ -112,7 +112,7 @@ export const techLinks: TechLink[] = [
     },
   {
       title: 'Hacker News',
-      description: '每天扫一眼标题，深读靠运气',
+      description: 'Her gün başlıklara göz atıp derinlemesine okumaları şansa bırakıyorum',
       href: 'https://news.ycombinator.com',
       group: 'community',
       icon: 'message-square',
@@ -120,15 +120,15 @@ export const techLinks: TechLink[] = [
     },
   {
       title: 'V2EX',
-      description: '中文技术社区，看大家折腾什么东西',
+      description: 'İnsanların nelerle uğraştığını takip ettiğim teknoloji topluluğu',
       href: 'https://www.v2ex.com',
       group: 'community',
       icon: 'messages-square',
       external: true,
     },
   {
-      title: '少数派',
-      description: '写长文时会参考它的排版和节奏',
+      title: 'Sspai',
+      description: 'Uzun yazılar yazarken sayfa düzeni ve akış için referans aldığım site',
       href: 'https://sspai.com',
       group: 'write',
       icon: 'pen-line',
@@ -136,16 +136,16 @@ export const techLinks: TechLink[] = [
     },
   {
       title: 'Obsidian',
-      description: '文章草稿都在本地 Markdown 里，先写好再发布',
+      description: 'Yazı taslakları yerel Markdown dosyalarında durur, önce yazar sonra yayınlarım',
       href: 'https://obsidian.md',
       group: 'write',
       icon: 'notebook-pen',
       external: true,
-      status: '主力笔记',
+      status: 'Ana not aracı',
     },
   {
       title: 'Raycast',
-      description: '启动器、剪贴板历史、窗口管理，一个顶好几个',
+      description: 'Başlatıcı, pano geçmişi, pencere yönetimi — tek başına birçoğunun yerini tutuyor',
       href: 'https://www.raycast.com',
       group: 'tools',
       icon: 'command',
@@ -153,7 +153,7 @@ export const techLinks: TechLink[] = [
     },
   {
       title: 'Excalidraw',
-      description: '画架构草图和手示意图，不需要好看，需要快',
+      description: 'Mimari taslaklar ve el çizimi şemalar için; güzel değil hızlı olması yeterli',
       href: 'https://excalidraw.com',
       group: 'tools',
       icon: 'pen-tool',
@@ -161,20 +161,20 @@ export const techLinks: TechLink[] = [
     },
   {
       title: 'Mastodon',
-      description: '偶尔发一些不成文章的碎片想法',
+      description: 'Bazen yazıya dönüşmeyen dağınık düşünceleri paylaştığım yer',
       href: 'https://mastodon.social',
       group: 'elsewhere',
       icon: 'at-sign',
       external: true,
     },
   {
-      title: 'RSS 阅读器',
-      description: '用 RSS 追博客，信息来源自己做主',
+      title: 'RSS Okuyucu',
+      description: 'Blogları RSS ile takip etmek; bilgi kaynağının kontrolü bende',
       href: 'https://netnewswire.com',
       group: 'currently-using',
       icon: 'rss',
       external: true,
-      status: '在读 40+ 订阅',
+      status: '40+ abonelik',
     },
   {
       title: 'TowardsLight',
@@ -185,14 +185,14 @@ export const techLinks: TechLink[] = [
       featured: true,
     },
   {
-      title: 'TowardsLight 个人站',
-      description: '个人博客，敬请浏览！',
+      title: 'TowardsLight Kişisel Site',
+      description: 'Kişisel blog, göz atabilirsiniz!',
       href: 'https://towardslightcontent.vercel.app/',
       group: 'towards-light',
       icon: 'archive',
       external: true,
       featured: true,
-      status: 'upgrading',
+      status: 'güncelleniyor',
       home: true,
     },
 ];

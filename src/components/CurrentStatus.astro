@@ -4,17 +4,17 @@ import { site } from '../data/site';
 const { mode, text } = site.currentStatus;
 
 const modeLabel: Record<string, string> = {
-  writing: 'Writing',
-  building: 'Building',
-  available: 'Available',
-  offline: 'Offline',
+  writing: 'Yazıyor',
+  building: 'Geliştiriyor',
+  available: 'Müsait',
+  offline: 'Çevrimdışı',
 };
 ---
 
 <div
   class="current-status"
   role="status"
-  aria-label={`当前状态:${modeLabel[mode]}`}
+  aria-label={`Mevcut durum: ${modeLabel[mode]}`}
   transition:name="hero-status"
 >
   <span class:list={['status-dot', `mode-${mode}`]} aria-hidden="true"></span>

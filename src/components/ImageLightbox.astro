@@ -5,7 +5,7 @@
  */
 ---
 
-<div class="lightbox" data-lightbox hidden role="dialog" aria-modal="true" aria-label="放大查看图片">
+<div class="lightbox" data-lightbox hidden role="dialog" aria-modal="true" aria-label="Görseli büyüt">
   <figure class="lightbox-figure">
     <img data-lightbox-img alt="" decoding="async" />
     <figcaption class="lightbox-caption font-mono" data-lightbox-caption></figcaption>
@@ -127,7 +127,7 @@
         el.dataset.zoomBound = '1';
         el.setAttribute('tabindex', '0');
         el.setAttribute('role', 'button');
-        el.setAttribute('aria-label', `放大查看图片${el.alt ? `:${el.alt}` : ''}`);
+        el.setAttribute('aria-label', `Görseli büyüt${el.alt ? `: ${el.alt}` : ''}`);
         // 加载失败的图(naturalWidth 为 0)不放大,避免灯箱里只剩 alt 文本
         const tryOpen = () => {
           if (el.complete && el.naturalWidth === 0) return;

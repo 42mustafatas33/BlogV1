@@ -10,17 +10,17 @@ const posts = await getAllPosts();
 const categories = [...collectCategories(posts).entries()];
 ---
 
-<BaseLayout title="Categories" description={`${site.siteName} 的文章分类`}>
+<BaseLayout title="Kategoriler" description={`${site.siteName} yazı kategorileri`}>
   <PageVisualStage
     title={site.pages.categories.title}
     titleEn={site.pages.categories.titleEn}
     description={site.pages.categories.description}
     image={site.pageBackdrops.categories || undefined}
-    meta={`共 ${categories.length} 个分类`}
+    meta={`Toplam ${categories.length} kategori`}
   />
   <div class="shell-container">
     <FloatingMainCard overlap="stage">
-      {categories.length > 0 ? <CategoryIndex categories={categories} /> : <p class="empty">还没有分类。</p>}
+      {categories.length > 0 ? <CategoryIndex categories={categories} /> : <p class="empty">Henüz kategori yok.</p>}
     </FloatingMainCard>
   </div>
 </BaseLayout>

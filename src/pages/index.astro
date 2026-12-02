@@ -51,26 +51,26 @@ const totalChars = posts.reduce((sum, p) => sum + countWords(p.body ?? ''), 0);
 const tagCount = collectTags(posts).size;
 const statsSegments: StatSegment[] = firstPost
   ? [
-      { t: 'text', v: `自 ${firstDate} 的第一篇起 · 已写 ` },
+      { t: 'text', v: `${firstDate} tarihinden beri · ` },
       { t: 'num', v: dayCount },
-      { t: 'text', v: ' 天 · ' },
+      { t: 'text', v: ' gün · ' },
       { t: 'num', v: posts.length },
-      { t: 'text', v: ' 篇文章 · ' },
+      { t: 'text', v: ' yazı · ' },
       ...(totalChars >= 10000
         ? ([
-            { t: 'text', v: '约 ' },
+            { t: 'text', v: 'yaklaşık ' },
             { t: 'num', v: Math.round(totalChars / 1000) / 10, d: 1 },
-            { t: 'text', v: ' 万字 · ' },
+            { t: 'text', v: ' bin kelime · ' },
           ] as StatSegment[])
         : ([
-            { t: 'text', v: '共 ' },
+            { t: 'text', v: 'toplam ' },
             { t: 'num', v: totalChars },
-            { t: 'text', v: ' 字 · ' },
+            { t: 'text', v: ' kelime · ' },
           ] as StatSegment[])),
       { t: 'num', v: tagCount },
-      { t: 'text', v: ' 个标签' },
+      { t: 'text', v: ' etiket' },
     ]
-  : [{ t: 'text', v: '还没有文章，敬请期待' }];
+  : [{ t: 'text', v: 'Henüz yazı yok, yakında burada' }];
 ---
 
 {/*
@@ -137,7 +137,7 @@ const statsSegments: StatSegment[] = firstPost
           <img
             decoding="async"
             src={u(site.avatar)}
-            alt={`${site.author} 的头像`}
+            alt={`${site.author} profil fotoğrafı`}
             class="intro-avatar"
             width="64"
             height="64"
@@ -158,7 +158,7 @@ const statsSegments: StatSegment[] = firstPost
           featuredPosts.length > 0 && (
             <>
               <section>
-                <SectionHeader title="精选文章" />
+                <SectionHeader title="Öne Çıkan Yazılar" />
                 <div class="featured-posts">
                   {featuredPosts.map((post) => <FeaturedPostCard post={post} />)}
                 </div>
@@ -172,7 +172,7 @@ const statsSegments: StatSegment[] = firstPost
         {
           recentPosts.length > 0 && (
             <section>
-              <SectionHeader title="近期文章" count={posts.length} href={u('/archive')} linkText="归档" />
+              <SectionHeader title="Son Yazılar" count={posts.length} href={u('/archive')} linkText="Arşiv" />
               <PostList posts={recentPosts} />
             </section>
           )
@@ -182,7 +182,7 @@ const statsSegments: StatSegment[] = firstPost
 
         {/* 精选技术链接 */}
         <section>
-          <SectionHeader title="常用去处" href={u('/links')} linkText="完整目录" />
+          <SectionHeader title="Sık Kullanılanlar" href={u('/links')} linkText="Tüm bağlantılar" />
           <div class="featured-links">
             {homeLinks.map((link) => <TechLinkCard link={link} tone={groupTone.get(link.group)} />)}
           </div>
@@ -193,11 +193,11 @@ const statsSegments: StatSegment[] = firstPost
         {/* 联系与订阅 */}
         <section class="home-contact">
           <p class="contact-text">
-            文章通过 <a href={u('/rss.xml')}>RSS</a> 发布更新，也欢迎邮件交流:
+            Yazılar <a href={u('/rss.xml')}>RSS</a> üzerinden de yayınlanıyor, e-posta ile iletişime geçebilirsiniz:
             <a href={`mailto:${site.email}`}>{site.email}</a>
           </p>
           <a href={u('/archive')} class="contact-cta font-ui">
-            浏览全部文章 <Icon name="arrow-right" size={15} />
+            Tüm yazılara göz at <Icon name="arrow-right" size={15} />
           </a>
         </section>
       </FloatingMainCard>

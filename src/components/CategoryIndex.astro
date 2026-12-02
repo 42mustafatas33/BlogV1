@@ -11,7 +11,7 @@ interface Props {
 
 const { categories } = Astro.props;
 
-const fallback = { icon: 'folder', tone: 'accent' as const, description: '这个分类下的文章' };
+const fallback = { icon: 'folder', tone: 'accent' as const, description: 'Bu kategorideki yazılar' };
 const metaOf = (name: string) => site.categoryMeta[name] ?? fallback;
 ---
 
@@ -30,11 +30,11 @@ const metaOf = (name: string) => site.categoryMeta[name] ?? fallback;
             <span class:list={['card-icon', `tone-${meta.tone}`]} aria-hidden="true">
               <Icon name={meta.icon} size={17} />
             </span>
-            <span class="card-count font-mono">{posts.length} 篇</span>
+            <span class="card-count font-mono">{posts.length} yazı</span>
           </div>
           <h2 class="card-name font-display">{name}</h2>
           <p class="card-desc">{meta.description}</p>
-          <p class="card-latest font-mono">最近更新 {formatDate(posts[0].data.pubDate)}</p>
+          <p class="card-latest font-mono">Son güncelleme {formatDate(posts[0].data.pubDate)}</p>
           <svg class="card-trace" aria-hidden="true"><path pathLength="100" /></svg>
         </a>
       );

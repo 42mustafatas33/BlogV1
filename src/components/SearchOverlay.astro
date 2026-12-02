@@ -24,14 +24,14 @@ import Icon from './Icon.astro';
     data-search-context
     role="dialog"
     aria-modal="true"
-    aria-label="搜索文章"
+    aria-label="Yazılarda ara"
   >
     <div class="search-input-row">
       <Icon name="search" size={18} />
       <input
         type="search"
-        placeholder="搜索标题、标签、正文…"
-        aria-label="搜索文章"
+        placeholder="Başlık, etiket veya içerik ara…"
+        aria-label="Yazılarda ara"
         autocomplete="off"
         data-search-input
         role="combobox"
@@ -453,7 +453,7 @@ import Icon from './Icon.astro';
         recent.map((doc, i) =>
           buildRow(doc, { text: firstSentence(doc.description), ranges: [] }, undefined, `sr-opt-${i}`),
         ),
-        docs.length ? `共 ${docs.length} 篇文章,可搜标题、标签、正文` : '还没有文章',
+        docs.length ? `Toplam ${docs.length} yazı · Başlık, etiket veya içerik arayabilirsiniz` : 'Henüz yazı yok',
       );
       return;
     }
@@ -465,7 +465,7 @@ import Icon from './Icon.astro';
         const titleMatch = r.matches?.find((m) => m.key === 'title');
         return buildRow(r.item, pickSnippet(r), titleMatch?.indices, `sr-opt-${i}`);
       }),
-      ranked.length ? `${ranked.length} 条结果` : `没有找到「${query}」的文章`,
+      ranked.length ? `${ranked.length} sonuç` : `«${query}» için yazı bulunamadı`,
     );
   }
 

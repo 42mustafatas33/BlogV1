@@ -13,7 +13,7 @@ export function initMermaidFigures(): void {
         const toCode = fig.dataset.view !== 'code';
         fig.dataset.view = toCode ? 'code' : 'diagram';
         toggle.setAttribute('aria-pressed', String(toCode));
-        toggle.setAttribute('aria-label', toCode ? '切换到图' : '切换到代码');
+        toggle.setAttribute('aria-label', toCode ? 'Diyagrama geç' : 'Koda geç');
       });
 
       const copyBtn = fig.querySelector<HTMLButtonElement>('.mmd-copy');
@@ -23,13 +23,13 @@ export function initMermaidFigures(): void {
         try {
           await navigator.clipboard.writeText(src);
           copyBtn.classList.add('copied');
-          copyBtn.setAttribute('aria-label', '已复制');
+          copyBtn.setAttribute('aria-label', 'Kopyalandı');
           window.setTimeout(() => {
             copyBtn.classList.remove('copied');
-            copyBtn.setAttribute('aria-label', '复制图源');
+            copyBtn.setAttribute('aria-label', 'Diyagram kaynağını kopyala');
           }, 1200);
         } catch {
-          copyBtn.title = '复制失败,请手动选择';
+          copyBtn.title = 'Kopyalanamadı, lütfen manuel seçin';
         }
       });
     });

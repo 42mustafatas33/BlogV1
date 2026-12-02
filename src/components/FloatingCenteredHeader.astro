@@ -15,13 +15,13 @@ function isActive(href: string) {
 ---
 
 <header class="site-header" transition:persist="site-header">
-  <nav class="nav-pill" aria-label="主导航" data-dock-zone>
+  <nav class="nav-pill" aria-label="Ana gezinme" data-dock-zone>
     {/* 液体皮肤:整条下轮廓(含圆头)是一条以鼠标为中心的光滑包络，
         单路径单描边，鼓包自然流入圆头，无接缝无截断面 */}
     <svg class="pill-skin" aria-hidden="true">
       <path data-pill-path d="" />
     </svg>
-    <a href={u('/')} class="site-mark" aria-label={`${site.siteName} 首页`}>
+    <a href={u('/')} class="site-mark" aria-label={`${site.siteName} Ana Sayfa`}>
       <span class="mark-dot" aria-hidden="true"></span>
       <span class="mark-text">{site.siteName}</span>
     </a>
@@ -56,13 +56,13 @@ function isActive(href: string) {
         class="dock-item"
         data-dock-item
         data-search-trigger
-        data-tip="搜索"
-        aria-label="搜索文章"
+        data-tip="Ara"
+        aria-label="Yazılarda ara"
         aria-haspopup="dialog"
       >
         <span class="dock-bubble" aria-hidden="true" />
         <Icon name="search" size={16} />
-        <span class="dock-tooltip" aria-hidden="true">search</span>
+        <span class="dock-tooltip" aria-hidden="true">Ara</span>
       </button>
       {
         site.socialLinks
@@ -89,7 +89,7 @@ function isActive(href: string) {
         type="button"
         class="menu-button"
         data-menu-button
-        aria-label="打开导航菜单"
+        aria-label="Gezinme menüsünü aç"
         aria-expanded="false"
         aria-controls="mobile-nav-panel"
       >
@@ -105,11 +105,11 @@ function isActive(href: string) {
       type="button"
       class="mobile-search-bar"
       data-search-trigger
-      aria-label="搜索文章"
+      aria-label="Yazılarda ara"
       aria-haspopup="dialog"
     >
       <Icon name="search" size={15} />
-      <span class="mobile-search-hint">搜索文章…</span>
+      <span class="mobile-search-hint">Yazılarda ara…</span>
     </button>
     <ul class="mobile-links">
       {
@@ -551,7 +551,7 @@ function isActive(href: string) {
     if (!button || !panel) return;
     clearTimeout(menuTimer);
     button.setAttribute('aria-expanded', 'false');
-    button.setAttribute('aria-label', '打开导航菜单');
+    button.setAttribute('aria-label', 'Gezinme menüsünü aç');
     panel.classList.remove('is-open');
     if (immediate) panel.hidden = true;
     else menuTimer = setTimeout(() => (panel.hidden = true), 220);
@@ -581,7 +581,7 @@ function isActive(href: string) {
       if (open) closeMenu();
       else {
         button.setAttribute('aria-expanded', 'true');
-        button.setAttribute('aria-label', '关闭导航菜单');
+        button.setAttribute('aria-label', 'Gezinme menüsünü kapat');
         panel.hidden = false;
         requestAnimationFrame(() => {
           if (!panel.hidden && button.getAttribute('aria-expanded') === 'true') panel.classList.add('is-open');

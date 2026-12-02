@@ -10,17 +10,17 @@ const posts = await getAllPosts();
 const tags = [...collectTags(posts).entries()].map(([tag, list]) => [tag, list.length] as [string, number]);
 ---
 
-<BaseLayout title="Tags" description={`${site.siteName} 的文章标签`}>
+<BaseLayout title="Etiketler" description={`${site.siteName} yazı etiketleri`}>
   <PageVisualStage
     title={site.pages.tags.title}
     titleEn={site.pages.tags.titleEn}
     description={site.pages.tags.description}
     image={site.pageBackdrops.tags || undefined}
-    meta={`共 ${tags.length} 个标签`}
+    meta={`Toplam ${tags.length} etiket`}
   />
   <div class="shell-container">
     <FloatingMainCard overlap="stage">
-      {tags.length > 0 ? <TagIndex tags={tags} /> : <p class="empty">还没有标签。</p>}
+      {tags.length > 0 ? <TagIndex tags={tags} /> : <p class="empty">Henüz etiket yok.</p>}
     </FloatingMainCard>
   </div>
 </BaseLayout>

@@ -51,7 +51,7 @@ const { panels, interval } = site.flipRow;
     }
   </div>
 
-  <div class="flip-dots" role="group" aria-label="切换内容栏">
+  <div class="flip-dots" role="group" aria-label="İçerik panelini değiştir">
     {
       panels.map((panel, i) => (
         <button
@@ -59,7 +59,7 @@ const { panels, interval } = site.flipRow;
           class="flip-dot"
           data-flip-dot={i}
           aria-pressed={i === 0 ? 'true' : 'false'}
-          aria-label={`切换到第 ${i + 1} 栏:${panel.label}`}
+          aria-label={`${i + 1}. panele geç: ${panel.label}`}
           title={panel.label}
         />
       ))

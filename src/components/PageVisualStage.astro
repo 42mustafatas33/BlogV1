@@ -86,10 +86,10 @@ const metaSegments = meta
     class="backdrop-toggle"
     data-backdrop-toggle
     aria-expanded="true"
-    aria-label="折叠页面顶部区域"
-    title="展开 / 折叠顶部区域"
+    aria-label="Sayfa üst alanını daralt"
+    title="Üst alanı aç / daralt"
   >
-    <span class="toggle-label font-ui">收起</span>
+    <span class="toggle-label font-ui">Daralt</span>
     <Icon name="chevron-up" size={14} class="toggle-icon" />
   </button>
 </section>
@@ -381,8 +381,8 @@ const metaSegments = meta
       btn.addEventListener('click', () => {
         const collapsed = stage.classList.toggle('is-collapsed');
         btn.setAttribute('aria-expanded', String(!collapsed));
-        btn.setAttribute('aria-label', collapsed ? '展开页面顶部区域' : '折叠页面顶部区域');
-        if (label) label.textContent = collapsed ? '展开' : '收起';
+        btn.setAttribute('aria-label', collapsed ? 'Sayfa üst alanını aç' : 'Sayfa üst alanını daralt');
+        if (label) label.textContent = collapsed ? 'Aç' : 'Daralt';
       });
     });
   }

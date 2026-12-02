@@ -130,18 +130,18 @@ const jsonLd = {
           updatedDate && (
             <span class="meta-item">
               <Icon name="refresh-cw" size={13} />
-              更新于 {formatDate(updatedDate)}
+              Güncelleme: {formatDate(updatedDate)}
             </span>
           )
         }
         <span class="meta-item">
           <Icon name="clock" size={13} />
-          约 {minutes} 分钟
+          Yaklaşık {minutes} dk
         </span>
       </div>
       {
         tags.length > 0 && (
-          <ul class="article-tags" aria-label="文章标签">
+          <ul class="article-tags" aria-label="Yazı etiketleri">
             {tags.map((tag) => (
               <li>
                 <a href={u(`/tags/${encodeURIComponent(tag)}`)} class="tag-pill font-mono">

@@ -63,7 +63,7 @@ export const site = {
   },
   currentStatus: {
     mode: 'Geliştiriyor' as 'writing' | 'Geliştiriyor' | 'available' | 'offline',
-    text: 'Yeni konular öğreniyor ve bloğumu düzenliyorum.',
+    text: 'Meraklı bir gencin öğrendiklerini ve araştırdıklarını yazdığı bu ajandaya hoşgeldiniz.',
   },
   stack: ['Git & GitHub', 'Python', 'Elektronik', 'Notlar', 'Astro'],
   /** Kategori simgeleri ve açıklamaları */

@@ -39,10 +39,10 @@ for (const h of toc) {
         aria-controls="toc-panel"
       >
         <Icon name="list" size={15} />
-        <span>本文目录</span>
+        <span>İçindekiler</span>
         <Icon name="chevron-down" size={14} class="toc-chevron" />
       </button>
-      <nav class="toc-panel" id="toc-panel" data-toc-panel hidden aria-label="文章目录">
+      <nav class="toc-panel" id="toc-panel" data-toc-panel hidden aria-label="Yazı içindekileri">
         <ul>
           {toc.map((h) => (
             <li class={`lv-${levelOf(h.depth)}`}>
@@ -57,11 +57,11 @@ for (const h of toc) {
 
 {
   toc.length > 0 && variant === 'desktop' && (
-    <nav class="toc-desktop" aria-label="文章目录">
+    <nav class="toc-desktop" aria-label="Yazı içindekileri">
       {/* 只有「CONTENTS 标题 + 目录列表」是滚动区;
           百分比钉在底部、进度轨道锚定可视高度,都不随列表滚动 */}
       <div class="toc-scroll">
-        <p class="toc-heading font-mono">CONTENTS</p>
+        <p class="toc-heading font-mono">İÇİNDEKİLER</p>
         <ul>
           {items.map((it) => (
             <li

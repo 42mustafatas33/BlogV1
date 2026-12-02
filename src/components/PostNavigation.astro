@@ -13,11 +13,11 @@ const { prev, next } = Astro.props;
 
 {
   (prev || next) && (
-    <nav class="post-nav" aria-label="上一篇 / 下一篇">
+    <nav class="post-nav" aria-label="Önceki / Sonraki yazı">
       {prev ? (
         <a href={u(`/posts/${prev.id}`)} class="nav-card prev">
           <span class="nav-label font-mono">
-            <Icon name="arrow-left" size={13} /> 上一篇
+            <Icon name="arrow-left" size={13} /> Önceki yazı
           </span>
           <span class="nav-title font-display">{prev.data.title}</span>
           <span class="nav-date font-mono">{formatDate(prev.data.pubDate)}</span>
@@ -28,7 +28,7 @@ const { prev, next } = Astro.props;
       {next ? (
         <a href={u(`/posts/${next.id}`)} class="nav-card next">
           <span class="nav-label font-mono">
-            下一篇 <Icon name="arrow-right" size={13} />
+            Sonraki yazı <Icon name="arrow-right" size={13} />
           </span>
           <span class="nav-title font-display">{next.data.title}</span>
           <span class="nav-date font-mono">{formatDate(next.data.pubDate)}</span>

@@ -26,8 +26,8 @@ const levelOf = (depth: number) => Math.min(depth - minDepth, 5);
         data-drawer-open
         aria-expanded="false"
         aria-controls="toc-drawer-panel"
-        aria-label="打开文章目录"
-        title="本文目录"
+        aria-label="Yazı içindekilerini aç"
+        title="İçindekiler"
       >
         <Icon name="list" size={17} />
       </button>
@@ -40,16 +40,16 @@ const levelOf = (depth: number) => Math.min(depth - minDepth, 5);
         data-drawer-panel
         role="dialog"
         aria-modal="true"
-        aria-label="文章目录"
+        aria-label="Yazı içindekileri"
         hidden
       >
         <div class="drawer-head">
-          <span class="drawer-title font-mono">CONTENTS</span>
+          <span class="drawer-title font-mono">İÇİNDEKİLER</span>
           <button
             type="button"
             class="drawer-close"
             data-drawer-close
-            aria-label="关闭文章目录"
+            aria-label="Yazı içindekilerini kapat"
           >
             <Icon name="x" size={16} />
           </button>

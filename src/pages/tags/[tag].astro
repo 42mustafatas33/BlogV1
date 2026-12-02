@@ -19,17 +19,17 @@ export async function getStaticPaths() {
 const { tag, posts } = Astro.props;
 ---
 
-<BaseLayout title={`标签 · ${tag}`} description={`标签「${tag}」下的所有文章`}>
+<BaseLayout title={`Etiket · ${tag}`} description={`«${tag}» etiketli tüm yazılar`}>
   <PageVisualStage
     title={tag}
     image={site.pageBackdrops.tags || undefined}
-    meta={`${posts.length} 篇文章`}
+    meta={`${posts.length} yazı`}
   />
   <div class="shell-container">
     <FloatingMainCard overlap="stage">
       <PostList posts={posts} showUpdated />
       <p class="back-line">
-        <a href={u('/tags')}>← 返回所有标签</a>
+        <a href={u('/tags')}>← Tüm etiketlere dön</a>
       </p>
     </FloatingMainCard>
   </div>

@@ -19,17 +19,17 @@ export async function getStaticPaths() {
 const { category, posts } = Astro.props;
 ---
 
-<BaseLayout title={`分类 · ${category}`} description={`分类「${category}」下的所有文章`}>
+<BaseLayout title={`Kategori · ${category}`} description={`«${category}» kategorisindeki tüm yazılar`}>
   <PageVisualStage
     title={category}
     image={site.pageBackdrops.categories || undefined}
-    meta={`${posts.length} 篇文章`}
+    meta={`${posts.length} yazı`}
   />
   <div class="shell-container">
     <FloatingMainCard overlap="stage">
       <PostList posts={posts} showUpdated />
       <p class="back-line">
-        <a href={u('/categories')}>← 返回所有分类</a>
+        <a href={u('/categories')}>← Tüm kategorilere dön</a>
       </p>
     </FloatingMainCard>
   </div>
