@@ -83,11 +83,8 @@ import Icon from './Icon.astro';
     min-height: 360px;
     max-height: 72vh;
     border-radius: 20px;
-    border: 1px solid color-mix(in oklab, var(--color-border) 70%, transparent);
-    /* 液态玻璃:半透明表面 + 强模糊 + 轻微提饱和 */
-    background: color-mix(in oklab, var(--color-surface) 68%, transparent);
-    backdrop-filter: blur(28px) saturate(1.6);
-    -webkit-backdrop-filter: blur(28px) saturate(1.6);
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
     box-shadow: 0 40px 120px rgba(20, 25, 20, 0.18);
     opacity: 0;
     transform: translateY(-14px) scale(0.98);
@@ -97,7 +94,7 @@ import Icon from './Icon.astro';
   }
 
   :global(html[data-theme='dark']) .search-modal {
-    background: color-mix(in oklab, var(--color-surface) 58%, transparent);
+    background: var(--color-surface);
     box-shadow: 0 40px 120px rgba(0, 0, 0, 0.5);
   }
 
