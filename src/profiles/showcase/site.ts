@@ -106,10 +106,11 @@ categoryMeta: {
       {
         label: 'ODAK ALANLARI',
         items: [
-          { icon: 'terminal', text: 'Git & Terminal' },
-          { icon: 'code', text: 'Python & Yapay Zeka' },
-          { icon: 'cpu', text: 'Sistem & Donanım' },
-          { icon: 'book-open', text: 'Öğrenme Notları' },
+          { icon: 'landmark', text: 'Tarih' },
+          { icon: 'plane', text: 'Havacılık' },
+          { icon: 'brain', text: 'Yapay Zeka' },
+          { icon: 'atom', text: 'Bilim' },
+          { icon: 'cpu', text: 'Elektronik' },
         ],
       },
       {
