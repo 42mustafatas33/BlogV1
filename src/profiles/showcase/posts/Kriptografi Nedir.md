@@ -34,4 +34,4 @@ Günümüzde kriptografi ile yapay zeka sistemleri iki yönlü bir etkileşim i�
 Günümüz bilgisayarları bu matematiksel problemleri çözebilmesi milyonlarca yıl sürer.Peki bir bilgisayarın yıllarını alan bir problemi saniyesinde çözen bir kuantum bilgisayarı bu problemleri çözemez mi?.Bu şuanlık için mümkün değil yada değildi?...
 
 > [!TIP] Sıradaki Yazı: Yapay Zeka İnternetin Şifresini Kırabilir mi?
-> Peki bugün tüm interneti koruyan RSA ve ECC gibi güçlü şifreleme algoritmaları, hızla gelişen kuantum bilgisayarlarları ve yapay zeka karşısında ne kadar dayanabilir? Bu sorunun cevabını  **[Yapay Zeka İnternetin Şifresini Kırabilir mi? ](/posts/posts/yapay-zeka-internetin-sifresini-kirabilir-mi)** yazımda ele aldım.
+> Peki bugün tüm interneti koruyan RSA ve ECC gibi güçlü şifreleme algoritmaları, hızla gelişen kuantum bilgisayarlarları ve yapay zeka karşısında ne kadar dayanabilir? Bu sorunun cevabını  **[Yapay Zeka İnternetin Şifresini Kırabilir mi? ](/posts/posts/yapay-zeka-internetin-şifresini-kirabilir-mi)** yazımda ele aldım.
